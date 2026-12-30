@@ -81,7 +81,7 @@ Aspiring AI Automation Engineer
 
 ## How this was built
 
-- **Built mostly with AI help**, around April to May 2026, while following Ostad Batch 5. Uploaded to GitHub later.
+- **Built mostly with AI help**, around April to May 2026, during an AI automation course (Ostad Batch 5, December 2025 to May 2026). Uploaded to GitHub on 31 July to 1 August 2026.
 - **What the files show:** a chat agent in n8n (OpenAI model with a simple memory) that can use four MCP connections: Google Calendar, Google Tasks, Google Sheets and Context7. The first three are small MCP servers, each in its own workflow file.
 - **What I can explain today:** only the general idea. I have not yet reviewed it node by node, so please don't read it as proof of my MCP skills.
-- **Status:** not re-run since. I plan to explain it part by part, then build a v2 myself.
+- **Status:** not re-run in n8n 3.x. I have been relearning n8n from zero since December 2026. I plan to explain this workflow part by part, then build a v2 myself.
